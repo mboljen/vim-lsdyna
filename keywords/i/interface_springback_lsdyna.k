@@ -1,4 +1,4 @@
 *INTERFACE_SPRINGBACK_LSDYNA
-$#    psid      nshv     ftype               ftnsr    nthhsv             intstrn
+$#    psid      nshv     ftype              ftensr    nthhsv     rflag   intstrn
          ?                   0
 $
