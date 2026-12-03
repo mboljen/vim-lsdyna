@@ -1,4 +1,4 @@
 *DAMPING_RELATIVE
-$#   cdamp      freq     pidrb      psid
+$#   cdamp      freq     pidrb      psid       dv2      lcid
          ?         ?         ?         ?
 $

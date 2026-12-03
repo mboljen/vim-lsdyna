@@ -6,8 +6,9 @@ $#  sensid      calc     sens1     sens2     sens3     sens4     sens5     sens6
          ?    MAXMAG         ?
          ?    MINMAG         ?
          ?  MULTIPLY         ?
-         ?      SQRY         ?
+         ?      SQRE         ?
          ?  SQRTSQRE         ?
+         ?      SQRT         ?
          ?    SUMABS         ?
          ?       SUM         ?
 $

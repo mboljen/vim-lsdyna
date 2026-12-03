@@ -1,4 +1,4 @@
-*DAMPING_MASS
-$#     pid      lcid        sf      flag
+*DAMPING_PART_MASS
+$#     pid      lcid        sf      flag    struct
          ?         ?
 $
